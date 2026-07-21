@@ -1,0 +1,1 @@
+Hello its Node js writing file using fs module
